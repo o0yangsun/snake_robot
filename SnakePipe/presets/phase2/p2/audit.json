@@ -1,0 +1,9 @@
+{
+  "exit_s": 64.89999999994583,
+  "post_mm": 365.6781544999999,
+  "min_final_x_mm": 436.7977274241796,
+  "max_vertex_radius_mm": 99.23079615347952,
+  "inside": true,
+  "crossed": true,
+  "accepted": true
+}

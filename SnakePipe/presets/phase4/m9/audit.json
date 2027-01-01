@@ -1,0 +1,12 @@
+{
+  "links_at_rim": 41,
+  "max_large_mm": 147.26992111430943,
+  "max_small_mm": 98.42532023708088,
+  "max_rim_mm": 98.8664118145661,
+  "exit_s": 56.939999999958,
+  "post_mm": 427.6238677,
+  "min_final_x_mm": 411.0785627281927,
+  "inside": true,
+  "crossed": true,
+  "accepted": true
+}

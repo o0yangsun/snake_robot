@@ -1,0 +1,15 @@
+{
+  "via_end": true,
+  "origin_check": false,
+  "min_forward_x_mm": 23.112224210666962,
+  "final_inside": 0,
+  "final_near": 41,
+  "turns": 2.9270524996840592,
+  "max_turns": 2.9270524996840592,
+  "final_radius_mm": 156.92147414394597,
+  "tail_mm": -981.7863310632935,
+  "hold_s": 4.160000000019863,
+  "wrapped_s": 79.02000000001325,
+  "transfer": true,
+  "accepted": true
+}

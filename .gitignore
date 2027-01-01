@@ -1,0 +1,17 @@
+# Keep the public repository limited to source and reviewed presets.
+*
+!*/
+!/.gitignore
+!/LICENSE
+!/*.md
+!/requirements.txt
+!/.github/pull_request_template.md
+!/C_Pedal/*.py
+!/SnakePipe/*.py
+!/SnakePipe/presets/**/*.json
+**/results/
+**/__pycache__/
+**/.idea/
+**/.venv/
+/Snake_Robot_Gait/
+/SnakePipe/original40/

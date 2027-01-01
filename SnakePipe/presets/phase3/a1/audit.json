@@ -1,0 +1,12 @@
+{
+  "closest_s": 5.6800000000002315,
+  "links_at_plate": 41,
+  "min_clearance_mm": -2.80291019853896,
+  "exit_s": 63.63999999994238,
+  "post_mm": 396.1136670000001,
+  "min_final_x_mm": 477.70039575129186,
+  "max_vertex_radius_mm": 99.20252272963394,
+  "inside": true,
+  "crossed": true,
+  "accepted": true
+}
